@@ -70,3 +70,10 @@ Para publicar: Marcelo cria o repositório público vazio com o nome exato
 Observação honesta: nesta demonstração os agendamentos ficam salvos no
 aparelho de quem agenda. Para a Natália ver os agendamentos de qualquer
 celular, o site real precisa de banco de dados.
+
+## v3 parceria (2026-12-19)
+Identidade real extraída do Instagram: parede marmorizada branco/cinza, preto,
+dourado e monograma NS em script (logo recortada da foto do studio, só
+aprimorada). Hero com vídeo real de unhas dela, seção do studio com foto real
+e parallax, galeria de trabalhos reais, mentoria com foto da turma.
+Link: https://espaco-natalia-silva.vercel.app?v=3
