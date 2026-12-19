@@ -7,7 +7,7 @@ Prévia construída em 2026-12-19 a partir dos achados públicos do Instagram
 
 ## Arquivos
 
-- `index.html` — versão autocontida (522 KB, fotos embutidas), pronta para publicar.
+- `index.html` — versão autocontida (365 KB, fotos embutidas), pronta para publicar.
 - `template.html` — fonte de edição com `{{foto}}` no lugar das imagens.
 - `assets/` — fotos originais (hero, spa e uma por serviço).
 - `vercel.json` — configuração mínima de hospedagem.
@@ -41,10 +41,11 @@ exemplo nesta prévia.
 
 ## Fotos
 
-Hero, alongamento, sala de estética e mentoria foram geradas como fotos
-realistas próprias. As demais vieram de busca de imagens públicas
-(cutilagem, manutenção, esmaltação, bronze, epilação e clareamento);
-trocar pelas fotos reais do espaço antes de usar como site oficial.
+Versão v2 (2026-12-19): 10 fotos reais baixadas dos perfis públicos
+@espaco.nataliasilva e @spa_bronzee_epilacaoeestetica — hero, seção de
+bronze e uma por serviço (alongamento, cutilagem, manutenção, esmaltação,
+bronzeamento, epilação, clareamento e mentoria/turma). Arquivos
+`assets/*-real-v2.webp`, otimizados e embutidos no index.html.
 
 ## Teste feito (390 px, Chromium headless)
 
