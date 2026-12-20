@@ -77,3 +77,20 @@ dourado e monograma NS em script (logo recortada da foto do studio, só
 aprimorada). Hero com vídeo real de unhas dela, seção do studio com foto real
 e parallax, galeria de trabalhos reais, mentoria com foto da turma.
 Link: https://espaco-natalia-silva.vercel.app?v=3
+
+## v5 tabela real + localização (2026-12-20)
+Natália enviou as tabelas: unhas (fibra R$ 110, alongamento em gel R$ 90,
+manutenção R$ 70, banho em gel R$ 70/50, cutilagens, adicionais e
+tradicional mão/pé), clareamento íntimo por área e combos (pagamento
+antecipado garante o valor do combo), estética (sobrancelhas, facial e
+corporal, remoção de sinais a consultar), epilação na cera completa com
+combo e 10% de desconto nos procedimentos do mesmo dia, extensão de
+cílios (Classic R$ 80 a Volume Russo R$ 140) e bronzeamento natural só
+sábado e domingo por agendamento (valor a consultar). Catálogo por
+categoria com filtro e agendamento de todos os 55 serviços dentro do
+site, painel da dona PIN demo 1234. WhatsApp dela (87) 99156-4362 nos
+contatos gerais e endereço Rua Santo Antônio de Pádua, em frente à
+pracinha da Capela, Cachoeirinha-PE, com mapa do Google incorporado e
+botão para abrir no Maps. Durações e horários seguem estimativas da
+prévia. Fonte de edição: `template.html` + `build.py` gera o
+`index.html` autocontido. Link: https://espaco-natalia-silva.vercel.app?v=5
