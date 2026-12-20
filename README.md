@@ -94,3 +94,9 @@ pracinha da Capela, Cachoeirinha-PE, com mapa do Google incorporado e
 botão para abrir no Maps. Durações e horários seguem estimativas da
 prévia. Fonte de edição: `template.html` + `build.py` gera o
 `index.html` autocontido. Link: https://espaco-natalia-silva.vercel.app?v=5
+
+## v6 localização corrigida (2026-12-20)
+Botão "Abrir no Google Maps" aponta para o link exato enviado pela Natália:
+https://maps.app.goo.gl/jUbfSMnfv8WY1Jwo7
+Mapa incorporado busca "Espaço Natália Silva, Rua Santo Antônio de Pádua,
+Cachoeirinha - PE". Link: https://espaco-natalia-silva.vercel.app?v=6
