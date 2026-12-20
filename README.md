@@ -100,3 +100,16 @@ Botão "Abrir no Google Maps" aponta para o link exato enviado pela Natália:
 https://maps.app.goo.gl/jUbfSMnfv8WY1Jwo7
 Mapa incorporado busca "Espaço Natália Silva, Rua Santo Antônio de Pádua,
 Cachoeirinha - PE". Link: https://espaco-natalia-silva.vercel.app?v=6
+
+## v7 podologia (2026-12-20)
+Natália também é podóloga clínica (@natalia_silva_podologa, 942 seguidores):
+unha encravada/espícula, órtese ungueal, onicomicose com coleta para
+laboratório, verruga plantar, calo com núcleo, desbaste plantar, profilaxia,
+pé diabético, onicofose e home care, com atendimento em Cachoeirinha,
+Salgueiro, Mirandiba e Serra Talhada. Valores não fixos, definidos após a
+avaliação de cada caso: a Avaliação Podológica entra no catálogo e no
+agendamento como "Após avaliação", sem preço na tela. Seção própria de
+podologia com link para o perfil. O conector do Instagram não entregou
+arquivo de foto dos posts de podologia, então a seção usa a foto real do
+studio e a categoria usa a logo real, sem foto gerada. Link:
+https://espaco-natalia-silva.vercel.app?v=7
